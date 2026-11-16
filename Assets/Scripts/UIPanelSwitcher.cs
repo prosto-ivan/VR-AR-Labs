@@ -6,6 +6,7 @@ public class UIPanelSwitcher : MonoBehaviour
     [SerializeField] private GameObject infoPanel;
     [SerializeField] private GameObject formPanel;
     [SerializeField] private GameObject assemblyPanel;
+    [SerializeField] private GameObject telemetryPanel;
 
     private void Start()
     {
@@ -27,10 +28,16 @@ public class UIPanelSwitcher : MonoBehaviour
         SetActivePanel(assemblyPanel);
     }
 
+    public void ShowTelemetryPanel()
+    {
+        SetActivePanel(telemetryPanel);
+    }
+
     private void SetActivePanel(GameObject selectedPanel)
     {
         infoPanel.SetActive(selectedPanel == infoPanel);
         formPanel.SetActive(selectedPanel == formPanel);
         assemblyPanel.SetActive(selectedPanel == assemblyPanel);
+        telemetryPanel.SetActive(selectedPanel == telemetryPanel);
     }
 }

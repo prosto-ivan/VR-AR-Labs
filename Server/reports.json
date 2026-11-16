@@ -1,0 +1,20 @@
+[
+  {
+    "studentId": "IK-33_Garan_Ivan",
+    "userName": "АВОП",
+    "sceneName": "Lab5_Network",
+    "executionTimeSeconds": 131.0172119140625,
+    "errorsCount": 0,
+    "completedAt": "2026-11-16T23:04:18",
+    "result": "PC assembly completed"
+  },
+  {
+    "studentId": "IK-33_Garan_Ivan",
+    "userName": "АВОП",
+    "sceneName": "Lab5_Network",
+    "executionTimeSeconds": 131.44862365722656,
+    "errorsCount": 0,
+    "completedAt": "2026-11-16T23:04:18",
+    "result": "PC assembly completed"
+  }
+]
